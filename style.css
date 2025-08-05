@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-image: url('pattern.png');
+  background-repeat: repeat;
+  color: #333;
+}
+
+header {
+  background: #fff;
+  padding: 1em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  width: 100px;
+  height: auto;
+}
+
+main {
+  background: #eee;
+  padding: 1em;
+}
+
+.video-text {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  background-color: #ddd;
+  padding: 1em;
+}
+
+.video {
+  flex: 1 1 400px;
+}
+
+.text {
+  flex: 2 1 400px;
+}
+
+.links {
+  background-color: #a32;
+  padding: 1em;
+  text-align: center;
+}
+
+.links a img {
+  width: 200px;
+  margin: 0 10px;
+  vertical-align: middle;
+  border-radius: 8px;
+}
+
+.panda {
+  content: url("red-panda.jpg");
+  width: 1200px;
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
